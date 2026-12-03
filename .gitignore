@@ -1,0 +1,6 @@
+node_modules/
+*.tmp
+test/task-board.json
+test/ws/
+test/task-board-files/
+.pnpm-store/

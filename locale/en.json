@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Task Board",
+    "description": "A personal issue tracker page in the sidebar: projects with keys and optional workspace bindings, people, per-project task groups, and a kanban board of issues with markdown descriptions and comments, pasted or dropped attachments (screenshots and files, stored under the workspace's .jira folder), priorities, labels, due dates, and assignees. Drag cards between columns to change status. Issues can be moved between projects (renumbered in the target)."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "dsh-task-board",
+  "version": "1.4.0",
+  "description": "Personal issue tracker in the DeepSeek Harness Web sidebar: projects with keys and optional workspace bindings, people, per-project task groups, and a kanban board of issues with markdown descriptions and comments, pasted or dropped attachments (screenshots and files, stored under the workspace's .jira folder), priorities, labels, due dates, assignees, and comments. Issues can be moved between projects (renumbered in the target).",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "test",
+    "README.md",
+    "README.ru.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/load.mjs && node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThisIsLamer/dsh-tasks-board-plugin.git"
+  },
+  "homepage": "https://github.com/ThisIsLamer/dsh-tasks-board-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/ThisIsLamer/dsh-tasks-board-plugin/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "jira",
+    "issue-tracker",
+    "kanban",
+    "task-board",
+    "plugin"
+  ],
+  "license": "MIT",
+  "author": "ThisIsLamer"
+}
