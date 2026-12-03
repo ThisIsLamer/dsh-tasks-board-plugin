@@ -9,7 +9,7 @@ and assignees. Descriptions and comments are Markdown; screenshots and files
 paste straight in with <kbd>Ctrl+V</kbd> and are stored under the workspace's
 `.jira/` folder.
 
-![Task board](docs/board.png)
+![Task board](docs/board.png?v=2)
 
 ## Features
 
@@ -40,11 +40,11 @@ paste straight in with <kbd>Ctrl+V</kbd> and are stored under the workspace's
 - **Localized** — English, Russian and Chinese; the page follows the harness
   UI locale (a Russian browser gets a Russian board).
 
-![Issue detail with Markdown preview](docs/detail.png)
+![Issue detail with Markdown preview](docs/detail.png?v=2)
 
-![New issue dialog](docs/new-issue.png)
+![New issue dialog](docs/new-issue.png?v=2)
 
-![Task groups](docs/groups.png)
+![Task groups](docs/groups.png?v=2)
 
 ## Installation
 
